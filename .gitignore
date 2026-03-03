@@ -1,0 +1,17 @@
+# Database credentials - kabhi push mat karna
+includes/config.php
+
+# Uploaded resumes - personal files hain
+uploads/*
+!uploads/.htaccess
+
+# Database file - sensitive hai
+database.sql
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+# uploads/.htaccess
+# Deny ALL direct HTTP access to uploaded files.
+# Serve them only through a PHP controller that validates session/permissions.
+
+Options -Indexes
+Order allow,deny
+Deny from all
+
+# Extra safety: prevent PHP execution even if a file slips through
+<FilesMatch "\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
